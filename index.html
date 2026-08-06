@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MIEJY13 — The Digital Renaissance</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;0,900;1,500;1,600;1,700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="stage">
+  <main class="panel">
+    <!-- Main Header Navigation -->
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="MIEJY13 Studio Home">
+        <div class="brand__icon-wrap">
+          <img src="assets/star.png" alt="MIEJY13 Emblem" class="brand__mark">
+        </div>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a href="#home">Home</a>
+        <a href="#marketplace">Marketplace</a>
+        <a href="#artist">Artists</a>
+        <a href="#community">Community</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" 
+                aria-pressed="false" aria-label="Toggle dark and light theme" tabindex="0">
+          <span class="theme-toggle__track" aria-hidden="true">
+            <span class="theme-toggle__thumb"></span>
+          </span>
+          <span class="theme-toggle__label" id="themeLabel">Light</span>
+        </button>
+        <a class="login-link" href="#login">Login</a>
+        <span class="divider" aria-hidden="true">|</span>
+        <button class="btn btn--signup" type="button">Sign up</button>
+      </div>
+    </header>
+
+    <!-- Hero Showcase Section -->
+    <section class="hero" id="home">
+
+      <!-- Hero Copy & Artifact Highlights -->
+      <div class="hero__copy">
+        <p class="eyebrow">Unlock</p>
+
+        <div class="headline-wrap">
+          <h1 class="headline">The Digital<br>Renaissance</h1>
+        </div>
+
+        <p class="lede">Discover limited-edition digital sculptures and fine 3D artifacts<br>curated by pioneering global creators.</p>
+
+        <!-- Featured Artifact Cards -->
+        <div class="hero__cards-row">
+          <!-- Card 1: Bear -->
+          <article class="artifact-card" tabindex="0">
+            <div class="artifact-card__img-box">
+              <img src="assets/beer.png" alt="Bear sculpture artwork" class="artifact-card__img">
+            </div>
+            <h3 class="artifact-card__name">Bear</h3>
+            <p class="artifact-card__by">by Andrew Garf</p>
+            <div class="artifact-card__price-badge">$40</div>
+          </article>
+
+          <!-- Card 2: Lion -->
+          <article class="artifact-card" tabindex="0">
+            <div class="artifact-card__img-box">
+              <img src="assets/Lion.png" alt="Lion sculpture artwork" class="artifact-card__img">
+            </div>
+            <h3 class="artifact-card__name">Lion</h3>
+            <p class="artifact-card__by">by Jen Stark</p>
+            <div class="artifact-card__price-badge">$80</div>
+          </article>
+
+          <!-- Card 3: Cats -->
+          <article class="artifact-card" tabindex="0">
+            <div class="artifact-card__img-box">
+              <img src="assets/Cat.png" alt="Cats sculpture artwork" class="artifact-card__img">
+            </div>
+            <h3 class="artifact-card__name">Cats</h3>
+            <p class="artifact-card__by">by Casey Reas</p>
+            <div class="artifact-card__price-badge">$120</div>
+          </article>
+
+          <!-- Action CTA Container -->
+          <div class="start-btn-container">
+            <button class="btn btn--start" id="startBtn" type="button">
+              <span>Start</span>
+              <span class="play-badge" aria-hidden="true"></span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero 3D Artwork Composition & Authenticity Badge -->
+      <div class="hero__art">
+        <div class="hero__sidetext" aria-hidden="true">MIEJY13</div>
+
+        <div class="hero__figure">
+          <img src="assets/stone.png" alt="Floating granite stone sculpture detail" class="hero__stone">
+          <img src="assets/hand.png" alt="Gold-seamed marble hand artwork" class="hero__hand">
+        </div>
+
+        <div class="barcode-card">
+          <img src="assets/Barcode.png" alt="Digital provenance barcode verification" class="barcode-card__img">
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Studio Highlights Marquee Ticker -->
+    <footer class="marquee" aria-label="Studio Highlights">
+      <div class="marquee__content">
+        <div class="marquee__item">
+          <img src="assets/star.png" alt="" class="marquee__star">
+          <span>Curated 3D Sculptures</span>
+        </div>
+        <div class="marquee__item">
+          <img src="assets/star.png" alt="" class="marquee__star">
+          <span>Limited Digital Releases</span>
+        </div>
+        <div class="marquee__item">
+          <img src="assets/star.png" alt="" class="marquee__star">
+          <span>Provenance Verified</span>
+        </div>
+        <div class="marquee__item">
+          <img src="assets/star.png" alt="" class="marquee__star">
+          <span>Physical & Digital Synergy</span>
+        </div>
+        <div class="marquee__item">
+          <img src="assets/star.png" alt="" class="marquee__star">
+          <span>Creator Collective</span>
+        </div>
+        <img src="assets/star.png" alt="" class="marquee__star">
+      </div>
+    </footer>
+
+  </main>
+</div>
+
+<!-- Interactive Glassmorphic Modal -->
+<div class="modal-overlay" id="experienceModal" aria-hidden="true" role="dialog" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="modalClose" type="button" aria-label="Close dialog">&times;</button>
+    <div class="modal-header">
+      <img src="assets/star.png" alt="" class="modal-icon">
+      <span class="modal-eyebrow">MIEJY13 Studio</span>
+    </div>
+    <h2 class="modal-title" id="modalTitle">Welcome to The Digital Renaissance</h2>
+    <p class="modal-desc">
+      Step into our immersive gallery of sculptural fine art. Experience direct creator drops, verified provenance, and tangible 3D physical-digital pieces.
+    </p>
+    <div class="modal-actions">
+      <button class="btn btn--modal-primary" id="modalExploreBtn" type="button">Explore Gallery</button>
+      <button class="btn btn--modal-secondary" id="modalDismissBtn" type="button">Close</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
